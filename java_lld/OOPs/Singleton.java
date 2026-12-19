@@ -1,5 +1,11 @@
 package java_lld.OOPs;
-
+/*
+We use enum because ->
+- It is by default - public, static, final
+- Immune to reflection (modification of methods or classes or fields at runtime)
+- Thread safe - guarantedd bu JVM
+- Serializable - handles singleton identity automatically
+*/
 enum AppConfig{
     INSTANCE;
 
